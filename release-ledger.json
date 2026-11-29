@@ -57,6 +57,13 @@
         "critical": "A security fix for Juno's browser: a Chrome bug is being exploited right now, and this update fixes it.",
         "at": "2026-11-11T07:51:03.690Z",
         "by": "critical"
+      },
+      {
+        "version": "0.1.12",
+        "build": 1014,
+        "rollout": 10,
+        "at": "2026-11-29T21:04:48.000Z",
+        "by": "release"
       }
     ],
     "update-feed-beta.json": [
@@ -80,6 +87,13 @@
         "rollout": 100,
         "at": "2026-11-22T02:25:41.397Z",
         "by": "release"
+      },
+      {
+        "version": "0.1.12",
+        "build": 1014,
+        "rollout": 100,
+        "at": "2026-11-29T21:04:48.000Z",
+        "by": "release"
       }
     ],
     "update-feed-internal.json": [
@@ -102,6 +116,13 @@
         "build": 1013,
         "rollout": 100,
         "at": "2026-11-22T02:25:41.397Z",
+        "by": "release"
+      },
+      {
+        "version": "0.1.12",
+        "build": 1014,
+        "rollout": 100,
+        "at": "2026-11-29T21:04:48.000Z",
         "by": "release"
       }
     ],
