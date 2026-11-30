@@ -101,6 +101,13 @@
         "rollout": 100,
         "at": "2026-11-29T21:04:48.000Z",
         "by": "release"
+      },
+      {
+        "version": "0.1.12",
+        "build": 1014,
+        "rollout": 0,
+        "at": "2026-11-30T11:57:49.614Z",
+        "by": "halt"
       }
     ],
     "update-feed-internal.json": [
