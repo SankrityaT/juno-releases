@@ -25,5 +25,5 @@
     "channel": "stable",
     "chromium": "158.0.8127.88"
   },
-  "rollout": 10
+  "rollout": 0
 }
