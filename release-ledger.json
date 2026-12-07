@@ -101,6 +101,13 @@
         "rollout": 100,
         "at": "2026-12-07T15:14:51.724Z",
         "by": "critical"
+      },
+      {
+        "version": "0.1.13",
+        "build": 1015,
+        "rollout": 0,
+        "at": "2026-12-07T15:15:04.953Z",
+        "by": "halt"
       }
     ],
     "update-feed-beta.json": [
