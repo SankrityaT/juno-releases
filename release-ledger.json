@@ -123,6 +123,13 @@
         "rollout": 100,
         "at": "2026-12-07T15:15:34.693Z",
         "by": "rollback"
+      },
+      {
+        "version": "0.1.14",
+        "build": 1016,
+        "rollout": 100,
+        "at": "2026-12-07T20:26:39.026Z",
+        "by": "release"
       }
     ],
     "update-feed-beta.json": [
@@ -166,6 +173,13 @@
         "build": 1015,
         "rollout": 100,
         "at": "2026-12-07T05:26:31.555Z",
+        "by": "release"
+      },
+      {
+        "version": "0.1.14",
+        "build": 1016,
+        "rollout": 100,
+        "at": "2026-12-07T20:26:39.026Z",
         "by": "release"
       }
     ],
@@ -211,6 +225,13 @@
         "rollout": 100,
         "at": "2026-12-07T05:26:31.555Z",
         "by": "release"
+      },
+      {
+        "version": "0.1.14",
+        "build": 1016,
+        "rollout": 100,
+        "at": "2026-12-07T20:26:39.026Z",
+        "by": "release"
       }
     ],
     "update-feed.json": [
@@ -233,6 +254,11 @@
         "version": "0.1.11",
         "at": "2026-12-07T15:15:34.693Z",
         "by": "rollback"
+      },
+      {
+        "version": "0.1.14",
+        "at": "2026-12-07T20:26:39.026Z",
+        "by": "release"
       }
     ]
   }
