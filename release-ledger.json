@@ -108,6 +108,13 @@
         "rollout": 0,
         "at": "2026-12-07T15:15:04.953Z",
         "by": "halt"
+      },
+      {
+        "version": "0.1.11",
+        "build": 1011,
+        "rollout": 100,
+        "at": "2026-12-07T15:15:34.693Z",
+        "by": "rollback"
       }
     ],
     "update-feed-beta.json": [
@@ -213,6 +220,11 @@
         "version": "0.1.13",
         "at": "2026-12-07T05:26:31.555Z",
         "by": "release"
+      },
+      {
+        "version": "0.1.11",
+        "at": "2026-12-07T15:15:34.693Z",
+        "by": "rollback"
       }
     ]
   }
