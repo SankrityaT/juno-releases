@@ -25,5 +25,8 @@
     "channel": "stable",
     "chromium": "158.0.8127.123"
   },
-  "rollout": 100
+  "rollout": 100,
+  "critical": {
+    "reason": "Juno's browser needs this update to keep working. It installs when your Mac is idle; afterwards press Always Allow once to keep your sign-ins."
+  }
 }
